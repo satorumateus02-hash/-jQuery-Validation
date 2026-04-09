@@ -107,7 +107,7 @@ $("#formCurriculo").validate({
                  },
         txtarea: {
             required: "Digite a área de interesse",
-            minlength: "Digite pelo menos 3 caracteres"
+            minlength: "Digite pelo menos 2 caracteres"
         },
 
         txtexperiencia: {
